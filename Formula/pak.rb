@@ -1,25 +1,25 @@
 class Pak < Formula
   desc "Package manager for retro C and assembly development"
   homepage "https://github.com/manybyte/pak"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/manybyte/pak/releases/download/v0.1.2/pak-0.1.2-macos-arm64.tar.xz"
-      sha256 "aafc1f40be66465dd6e5a0c048831eaa78fb1219b475322d0b7b0114b15dd77a"
+      url "https://github.com/manybyte/pak/releases/download/v0.1.3/pak-0.1.3-macos-arm64.tar.xz"
+      sha256 "bb856be3abf3148d8d4fc7824618b6a6a1b9831e4aa6d7eca6f9d9021dd7c293"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/manybyte/pak/releases/download/v0.1.2/pak-0.1.2-macos-x64.tar.xz"
-      sha256 "9907e798a187bedbaf523cb8b31310d93111847e54686f1044e0a5eb558f7737"
+      url "https://github.com/manybyte/pak/releases/download/v0.1.3/pak-0.1.3-macos-x64.tar.xz"
+      sha256 "afc019993b4ab29a1f29e8937de32b80360b192a655a35ea65751fdbc3abd37f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/manybyte/pak/releases/download/v0.1.2/pak-0.1.2-linux-arm64.tar.xz"
-      sha256 "d1769d686214cb9e07f8eb75ff1ec0dd5509b47116e183870fdf055796a9e651"
+      url "https://github.com/manybyte/pak/releases/download/v0.1.3/pak-0.1.3-linux-arm64.tar.xz"
+      sha256 "5e4382e5ff0a0eb18e8981d17bcbeb95f2bf8824352a1bd75e9b39f41e6a3805"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/manybyte/pak/releases/download/v0.1.2/pak-0.1.2-linux-x64.tar.xz"
-      sha256 "7113b156fe478ffa606b7e76d86156e8696bc4382835fc312b25b9e6ae9a0d8c"
+      url "https://github.com/manybyte/pak/releases/download/v0.1.3/pak-0.1.3-linux-x64.tar.xz"
+      sha256 "e967f15bef696e1ab0b77c61141d4c3be0907cd900b4f47e1e3962ac6826fce7"
     end
   end
   license "MIT"
